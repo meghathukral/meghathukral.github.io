@@ -55,6 +55,18 @@
     <h2>News</h2>
     <div class="news">
       <div class="item">
+        <div class="date">Dec 2026</div>
+        <p>I will be at <strong>NeurIPS 2026 in Atlanta</strong> and would love to catch up!</p>
+      </div>
+      <div class="item">
+        <div class="date">Nov 2026</div>
+        <p>New <a href="https://arxiv.org/abs/2611.36621" target="_blank" rel="noopener noreferrer"><strong>WavEHR preprint</strong></a>: studying how well multimodal LLMs use health records and physiological waveforms for clinical prediction through subgroup evaluation, counterfactual experiments, and analysis of model internals.</p>
+      </div>
+      <div class="item">
+        <div class="date">Oct 2026</div>
+        <p><a href="https://ogmenrobotics.github.io/K9Bench/" target="_blank" rel="noopener noreferrer"><strong>K9-Bench</strong></a>, our work on benchmarking multimodal LLMs in the low-resource domain of canine behavior understanding, has been accepted to <strong>NeurIPS 2026</strong>!</p>
+      </div>
+      <div class="item">
   <div class="date">Jul 2026</div>
   <p>
     Excited to share that our work on EHR foundation models has been accepted at
@@ -129,7 +141,7 @@
     <div class="projects">
 
       <a class="project-card" href="https://ogmenrobotics.github.io/K9Bench/#">
-        <div class="thumb gradient-3"><span class="v-tag">under review</span></div>
+        <div class="thumb gradient-3"><span class="v-tag">NeurIPS '26</span></div>
         <div class="body">
           <h3>K9-Bench</h3>
           <p>A canine-centric video QA benchmark stress-testing long-horizon multimodal reasoning.</p>
@@ -182,46 +194,40 @@
     <p style="max-width:62ch">Also on <a href="https://scholar.google.com/citations?user=gUTZEvgAAAAJ">Google Scholar</a>.</p>
 
     <div class="year-group">
-      <h3>In Submission · Under Review</h3>
+      <h3>2026</h3>
+
+      <div class="pub" id="pub-k9">
+        <div><span class="vbadge">NeurIPS</span></div>
+        <div>
+          <div class="pub-title">K9-Bench: Evaluating Multimodal LLMs on Canine-Centric Videos</div>
+          <div class="pub-authors">K. Attarde*, Y. Ali*, <span class="me">M. Thukral</span><sup>†</sup>, D. Bhutani, T. Plötz, Z. Kira <span style="opacity:0.7;font-size:0.85em;">(* co-first, † core contributor)</span></div>
+          <div class="pub-venue">Accepted at NeurIPS 2026, Evaluations &amp; Datasets Track</div>
+          <p class="pub-abstract">A canine-centric video QA benchmark (~5,000 pairs across 913 dog videos, five task categories) stress-testing long-horizon multimodal reasoning in leading <strong>multimodal LLMs</strong> beyond human-centric scenes.</p>
+          <div class="pub-links"><a href="https://ogmenrobotics.github.io/K9Bench/">Project page</a><a href="https://arxiv.org/abs/2607.02680">arXiv</a></div>
+        </div>
+      </div>
+
+      <div class="pub" id="pub-mofa">
+        <div><span class="vbadge">NeurIPS-W</span></div>
+        <div>
+          <div class="pub-title">Attention Function as an Intrinsic Inductive Bias: How Models' Behavior Diverges in Novel Contexts</div>
+          <div class="pub-authors">D. G. Kang, <span class="me">M. Thukral</span>, K. Kim</div>
+          <div class="pub-venue">Accepted at the NeurIPS 2026 Workshop on Developmental Perspectives on AI (DevAI)</div>
+          <p class="pub-abstract">Examines how mixing softmax and sigmoid attention heads affects generalization under distribution shift.</p>
+          <div class="pub-links"><a href="https://arxiv.org/pdf/2609.39188">arXiv</a></div>
+        </div>
+      </div>
 
       <div class="pub" id="pub-hicd">
         <div><span class="vbadge">MLHC</span></div>
         <div>
           <div class="pub-title">Hierarchical Modeling of ICD Codes in EHR Foundation Models</div>
           <div class="pub-authors"><span class="me">M. Thukral</span>, D. G. Kang, R. P. Singh, S. K. Hiremath, K. Hänsel, T. Plötz</div>
-          <div class="pub-venue">Under review</div>
+          <div class="pub-venue">Accepted at Machine Learning for Healthcare (MLHC) 2026</div>
           <p class="pub-abstract">Studies the ICD-10-CM hierarchy as a general <strong>inductive bias</strong> for EHR foundation models. Encoding clinical hierarchy, either through additional tokens in a BERT-style transformer (<strong>HICD-BERT</strong>) or through ontology-derived edges over a code co-occurrence graph (<strong>HICD-Graph</strong>), improves over flat-code baselines on in-domain prediction and on cross-dataset transfer from MIMIC-IV to eICU.</p>
           <div class="pub-links"><a href="https://meghathukral.github.io/HICD_EHR_FMs/">Project page</a><a href="https://arxiv.org/pdf/2606.15447">arXiv</a></div>
         </div>
       </div>
-    </div>
-
-      <div class="pub" id="pub-wafer">
-        <div><span class="vbadge gray">under review</span></div>
-        <div>
-          <div class="pub-title">WavEHR: How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?</div>
-          <div class="pub-authors"><span class="me">M. Thukral</span>, et al.</div>
-          <div class="pub-venue">Under review</div>
-          <p class="pub-abstract">A large-scale zero-shot evaluation of medical <strong>multimodal LLMs</strong> on seven EHR + biosignal prediction tasks, to benchmark MLLM performance on multimodal reasoning for OOD clinical settings.</p>
-          <div class="pub-links"></div>
-        </div>
-      </div>
-
-      <div class="pub" id="pub-k9">
-        <div><span class="vbadge gray">under review</span></div>
-        <div>
-          <div class="pub-title">K9-Bench: Evaluating Multimodal LLMs on Canine-Centric Videos</div>
-          <div class="pub-authors">K. Attarde*, Y. Ali*, <span class="me">M. Thukral</span><sup>†</sup>, D. Bhutani, T. Plötz, Z. Kira <span style="opacity:0.7;font-size:0.85em;">(* co-first, † core contributor)</span></div>
-          <div class="pub-venue">Under review</div>
-          <p class="pub-abstract">A canine-centric video QA benchmark (~5,000 pairs across 913 dog videos, five task categories) stress-testing long-horizon multimodal reasoning in leading <strong>multimodal LLMs</strong> beyond human-centric scenes.</p>
-          <div class="pub-links"><a href="https://ogmenrobotics.github.io/K9Bench/#">Project page</a></div>
-        </div>
-      </div>
-
-    
-
-    <div class="year-group">
-      <h3>2026</h3>
 
       <div class="pub" id="pub-agentsense">
         <div><span class="vbadge">AAAI</span></div>
@@ -270,6 +276,21 @@
           <div class="pub-authors"><span class="me">M. Thukral</span>, C. Tanade, S.-A. Lee, J. Lee, H. Zhou, K. S. Chun, M. Gwak, et al.</div>
           <div class="pub-venue">arXiv:2601.12215, 2026. Currently under review. The shorter workshop version was accepted at the NeurIPS 2025 Workshop on Learning from Time Series for Health.</div>
           <div class="pub-links"><a href="projects/wavelet-ppg.html">Project page</a><a href="https://arxiv.org/pdf/2601.12215">arXiv</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="year-group">
+      <h3>In Submission · Under Review</h3>
+
+      <div class="pub" id="pub-wafer">
+        <div><span class="vbadge gray">under review</span></div>
+        <div>
+          <div class="pub-title">WavEHR: How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?</div>
+          <div class="pub-authors"><span class="me">M. Thukral</span>, et al.</div>
+          <div class="pub-venue">Under review</div>
+          <p class="pub-abstract">A large-scale zero-shot evaluation of medical <strong>multimodal LLMs</strong> on seven EHR + biosignal prediction tasks, to benchmark MLLM performance on multimodal reasoning for OOD clinical settings.</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2611.36621">arXiv</a></div>
         </div>
       </div>
     </div>
